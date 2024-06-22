@@ -1,5 +1,3 @@
-# Home
-
 ![nfs-in-linux.png](https://github.com/IsraelJorge/nfs/blob/main/assets/nfs-in-linux.png)
 
 Esta Wiki é parte integrante de um trabalho da disciplina de Sistemas Distribuídos do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz. 
